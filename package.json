@@ -1,0 +1,17 @@
+{
+  "name": "express-rest-session",
+  "version": "1.0.0",
+  "description": "REST API with Express for teaching CRUD, middleware, and error handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^7.5.0"
+  }
+}
